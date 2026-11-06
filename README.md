@@ -4,6 +4,8 @@
 
 **Consultor de IA na [A9 Educação](https://a9p.com.br/) · Desenvolvedor full stack web e mobile**
 
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=mauriciokruger&label=Profile%20views&color=0e75b6&style=flat)
+
 Ajudo gestores e equipes a usar inteligência artificial no trabalho de todo dia. Gosto de começar com uma tarefa real, como transformar uma reunião em próximos passos ou organizar o conhecimento que a equipe consulta toda semana.
 
 ## Como eu trabalho
