@@ -18,6 +18,7 @@ Minha experiência em desenvolvimento web e mobile me ajuda a traduzir essas esc
 
 - [A9 Educação](https://github.com/mauriciokruger/a9-educacao) · Skill com o guia de linguagem, identidade visual e modelos da A9.
 - [Otimização de telas e APIs](https://github.com/mauriciokruger/skill-otimizacao-de-telas) · Skill para desenvolver telas web com IA, otimizar consultas e validar o desempenho no navegador.
+- [A9 Depoimentos Clientes](https://github.com/mauriciokruger/a9-depoimentos-clientes) · Skill para registrar depoimentos de clientes no Google Docs a partir de vídeos ou transcrições, com trechos e minutagens.
 - [Jogo de digitação](https://github.com/mauriciokruger/jogo_digitacao) · Projeto pessoal para praticar digitação no navegador.
 
 ## Vamos conversar
